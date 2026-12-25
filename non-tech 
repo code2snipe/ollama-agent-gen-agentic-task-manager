@@ -1,0 +1,50 @@
+# ollama-agent-gen-agentic-task-manager
+
+Ever wanted your AI to actually DO things instead of just replying to your messages?
+
+That's what this project is about!
+
+This is a Python-based AI agent that takes a normal AI model and gives it the ability to perform tasks on your computer, like opening files or launching applications.
+
+## How to get started
+
+Don't worry if you're not a developer. Just follow these steps!
+
+### 1. Install Ollama
+Ollama is the software that lets you run AI models on your own computer.
+
+Download it here: https://ollama.com/download
+
+### 2. Get an AI model
+Once Ollama is installed, open it and download your preferred AI model.
+
+You can also do this through the terminal:
+
+```bash
+ollama pull qwen2.5:3b
+```
+
+### 3. Download the Python file
+Download `ollama_agent.py` from this repository.
+
+Save it somewhere easy to find, for example:
+
+`C:\Users\YourName\ollama_agent.py`
+
+### 4. Start your agent
+Open your terminal (Command Prompt or PowerShell), navigate to where you saved the file, and run:
+
+```bash
+python ollama_agent.py --model qwen2.5:3b
+```
+
+### 5. That's it!
+Your AI agent should now be ready to take instructions and perform supported tasks on your computer.
+
+## A few things to remember
+- Make sure Ollama is installed and running.
+- Download an AI model before starting.
+- Python must be installed on your computer.
+- The agent can only perform actions supported by its code.
+
+**Have fun, experiment, and let your AI do a little more than just talk!**
