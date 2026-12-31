@@ -50,3 +50,8 @@ And that's it, you're good to go!
 Make sure Ollama is running and your selected model is installed before starting the agent.
 
 Have fun experimenting with it!
+==============
+upate v1.0
+email function 
+mini multi tasking and  veture approach (my approach)
+======================
